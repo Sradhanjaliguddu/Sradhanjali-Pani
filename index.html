@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Sradhanjali Pani</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/Profile/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body data-screen-label="Portfolio — Sradhanjali Pani">
+
+    <nav>
+        <div class="nav-progress"></div>
+        <div class="nav-inner">
+            <a href="#top" class="logo" style="color: var(--ink);"><span class="dot"></span><span class="logo-name">Sradhanjali<span class="logo-last">&nbsp;Pani</span></span><span
+                    class="mk"
+                    style="font-size: 17px; color: var(--coffee, #6f4e37); transform: rotate(-6deg); display: inline-block; margin-left: 2px; font-weight: 700;">data
+                    scientist</span></a>
+            <div class="nav-links">
+                <a href="#work">Work</a>
+                <a href="#dayjob">Day Job</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn-hire">Hire Me</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobileNavToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" title="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+            <div class="mobile-nav-inner">
+                <a href="#work" class="mobile-link"><span>01</span> Featured Projects</a>
+                <a href="#dayjob" class="mobile-link"><span>02</span> Experience &amp; Education</a>
+                <a href="#skills" class="mobile-link"><span>03</span> Technical Toolbox</a>
+                <a href="#about" class="mobile-link"><span>04</span> About Sradhanjali</a>
+                <a href="#build" class="mobile-link"><span>05</span> How I Build</a>
+                <a href="#contact" class="mobile-link mobile-cta"><span>06</span> Contact / Hire Me →</a>
+                <a href="assets/Resume/Sradhanjali_Pani_Resume.pdf" class="mobile-resume-btn" download>
+                    <i class="fa-solid fa-download"></i> Download Resume (PDF)
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="hero-big">HELLO</div>
+        <div class="wrap" style="position: relative;">
+            <span class="hero-eyebrow">↓ hi! i'm Sradhanjali — Data Scientist &amp; ML Practitioner ↓</span>
+            <h1>
+                <span class="row"><span class="slam">DATA IN.</span></span>
+                <span class="row"><span class="slam"><span class="outline">INSIGHTS</span> OUT.</span></span>
+                <span class="row"><span class="slam"><span class="green" style="white-space: nowrap !important; display: inline-block;">ALWAYS IMPACTFUL.<svg class="draw"
+                                viewBox="0 0 720 100" fill="none" preserveAspectRatio="none">
+                                <ellipse cx="360" cy="50" rx="350" ry="42" stroke="#FF6B1A" stroke-width="4.5"
+                                    stroke-linecap="round" transform="rotate(-1 360 50)"></ellipse>
+                                <ellipse cx="358" cy="52" rx="340" ry="38" stroke="#FF6B1A" stroke-width="3"
+                                    stroke-linecap="round" transform="rotate(-2 358 52)"></ellipse>
+                            </svg></span></span></span>
+            </h1>
+
+            <div class="sticker" style="top: -2px; right: 7%;">open for roles ✌</div>
+
+            <div class="hero-id">
+                <span class="id-chip" style="--chip-rot: -1deg;">Data Scientist</span>
+                <span class="id-chip b" style="--chip-rot: 1.2deg;">Machine Learning &amp; AI</span>
+                <span class="id-chip c" style="--chip-rot: -1.6deg;">B.Tech · Computer Science (IoT)</span>
+            </div>
+
+            <div class="hero-sub">
+                <p>Passionate about uncovering hidden patterns, building predictive models, and turning high-volume data into business decisions. I blend statistics, machine learning, and data engineering to create
+                    <span class="hl">intelligent, data-driven solutions engineered to optimize processes, scale performance, and deliver actionable real-world impact</span>.
+                </p>
+
+                <div class="scroll-indicator">
+                    <svg width="80" height="52" viewBox="0 0 80 52" fill="none" class="draw scroll-arrow"
+                        style="overflow: visible;">
+                        <path d="M40 4 C 38 20, 39 36, 40 44" stroke="#23A05A" stroke-width="4.5"
+                            stroke-linecap="round" fill="none"></path>
+                        <path d="M28 34 L 40 46 L 52 34" stroke="#23A05A" stroke-width="4.5"
+                            stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+                    </svg>
+                    <span class="scroll-indicator-text">scroll — explore the work! ↓</span>
+                </div>
+            </div>
+
+            <div class="hero-ctas">
+                <a href="#work" class="btn-big">See My Work</a>
+                <a href="#contact" class="btn-ghost">Say Hello ↓</a>
+            </div>
+
+            <div class="hero-photo" id="heroPhoto" role="button" tabindex="0" aria-label="Toggle profile photo and avatar" aria-pressed="false" title="Click or tap to flip photo!">
+                <span class="tape" style="top: -14px; left: 50%; transform: translateX(-50%) rotate(-3deg);"></span>
+                <div class="photo-flipper-wrap">
+                    <div class="photo-flipper">
+                        <div class="photo-face photo-front">
+                            <img src="assets/Profile/Sradhanjali Pani.png" alt="Sradhanjali Pani - Real Photo" class="profile-img">
+                        </div>
+                        <div class="photo-face photo-back">
+                            <img src="assets/Profile/Avtar.png" alt="Sradhanjali Pani - Illustrated Avatar" class="profile-img" loading="eager">
+                        </div>
+                    </div>
+                </div>
+                <div class="cap" id="heroPhotoCap">
+                    <span class="cap-text">that's me :)</span>
+                    <span class="cap-flip-hint" aria-hidden="true">↻ flip</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="band band-ink scroll-l">
+        <div class="band-inner" data-repeat>
+            <span>DATA SCIENCE <em>★</em>
+                  MACHINE LEARNING <em>★</em>
+                  DATA ENGINEERING <em>★</em>
+                  DEEP LEARNING &amp; NLP <em>★</em>
+                  POWER BI <em>★</em></span>
+        </div>
+    </div>
+
+    <div class="band band-orange scroll-r">
+        <div class="band-inner" data-repeat>
+            <span>Sradhanjali <em>✿</em> PORTFOLIO <em>✿</em> 2026 <em>✿</em> DRIVEN BY DATA &amp; CURIOSITY <em>✿</em>
+            </span>
+        </div>
+    </div>
+
+    <section id="work">
+        <div class="wrap">
+            <div class="sec-head reveal">
+                <h2>Featured<br>Projects</h2>
+                <span class="note">hover the preview → explore the code!</span>
+            </div>
+            <div class="proj-list">
+
+                <!-- Project 01: Gurgaon Real Estate Data Analysis -->
+                <div class="proj reveal">
+                    <a class="proj-shot" href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener">
+                        <span class="tape" style="top: -14px; left: 40px; transform: rotate(-5deg);"></span>
+                        <span class="tape" style="top: -14px; right: 40px; transform: rotate(5deg);"></span>
+                        <img src="assets/Project/gurgaon-real-estate-eda.png" alt="Gurgaon Real Estate Data Analysis">
+                        <span class="visit">View Project ↗</span>
+                    </a>
+
+                    <div class="proj-info">
+                        <div class="idx">01</div>
+                        <h3>Gurgaon Real Estate Data Analysis</h3>
+                        <div class="type">Data Science &amp; EDA</div>
+
+                        <p>
+                            Engineered an end-to-end <strong>exploratory data analysis (EDA)</strong> workflow for real estate valuation. Performed rigorous <strong>data cleaning, feature engineering (Rate per Square Foot)</strong>, and in-depth statistical analysis across price, locality, BHK configurations, RERA approval status, and builder tiers to uncover key market valuation drivers.
+                        </p>
+
+                        <div class="proj-tags">
+                            <span class="ptag">Python</span>
+                            <span class="ptag">Pandas</span>
+                            <span class="ptag">NumPy</span>
+                            <span class="ptag">Seaborn</span>
+                            <span class="ptag">Matplotlib</span>
+                        </div>
+
+                        <a class="proj-link" href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener">→ explore on GitHub!</a>
+                    </div>
+                </div>
+
+                <!-- Project 02: Flipkart Sales Analysis Dashboard -->
+                <div class="proj reveal">
+                    <a class="proj-shot" href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener">
+                        <span class="tape" style="top: -14px; left: 40px; transform: rotate(-5deg);"></span>
+                        <span class="tape" style="top: -14px; right: 40px; transform: rotate(5deg);"></span>
+                        <img src="assets/Project/flipkart-sales-dashboard.png" alt="Flipkart Sales Analysis Dashboard">
+                        <span class="visit">View Project ↗</span>
+                    </a>
+
+                    <div class="proj-info">
+                        <div class="idx">02</div>
+                        <h3>Flipkart Sales Analysis Dashboard</h3>
+                        <div class="type">Business Intelligence &amp; Analytics</div>
+
+                        <p>
+                            Developed an interactive <strong>Power BI business intelligence dashboard</strong> with automated <strong>Power Query</strong> data transformation and custom <strong>DAX measures</strong>. Analyzed gross revenue, sales volumes, profit margins, customer segmentation, and regional KPIs to enable dynamic time-based reporting and product profitability analysis.
+                        </p>
+
+                        <div class="proj-tags">
+                            <span class="ptag">Power BI</span>
+                            <span class="ptag">Power Query</span>
+                            <span class="ptag">DAX</span>
+                            <span class="ptag">Data Visualization</span>
+                            <span class="ptag">KPI Modeling</span>
+                        </div>
+
+                        <a class="proj-link" href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener">→ explore on GitHub!</a>
+                    </div>
+                </div>
+
+                <!-- Project 03: Customer Order Management Control System -->
+                <div class="proj reveal">
+                    <a class="proj-shot" href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener">
+                        <span class="tape" style="top: -14px; left: 40px; transform: rotate(-4deg);"></span>
+                        <span class="tape" style="top: -14px; right: 40px; transform: rotate(4deg);"></span>
+                        <img src="assets/Project/customer-order-management.png" alt="Customer Order Management Control System">
+                        <span class="visit">Open Project ↗</span>
+                    </a>
+
+                    <div class="proj-info">
+                        <div class="idx">03</div>
+                        <h3>Customer Order Management System</h3>
+                        <div class="type">Database &amp; Backend Engineering</div>
+
+                        <p>
+                            Architected a relational <strong>MySQL 8 database</strong> with normalized master-child tables for Salespeople, Customers, and Orders leveraging primary and foreign key constraints. Built modular <strong>Python scripts with mysql.connector</strong> to automate transaction logic, incentive updates, and parameterized city-based filtering.
+                        </p>
+
+                        <div class="proj-tags">
+                            <span class="ptag">Python</span>
+                            <span class="ptag">MySQL 8</span>
+                            <span class="ptag">mysql.connector</span>
+                            <span class="ptag">Relational DB</span>
+                            <span class="ptag">ACID Transactions</span>
+                        </div>
+
+                        <a class="proj-link" href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener">→ explore on GitHub!</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="band band-green scroll-r">
+        <div class="band-inner" data-repeat>
+            <span>THE EXPERIENCE &amp; FOUNDATION <em>★</em> DATA SCIENCE · MACHINE LEARNING · DATA ENGINEERING <em>★</em> </span>
+        </div>
+    </div>
+
+    <section id="dayjob" style="border-bottom: 3px solid var(--ink);">
+        <div class="wrap">
+            <div class="sec-head reveal">
+                <h2>The Real<br>Me, On Paper</h2>
+                <span class="note">no fake titles here — this is what i actually do</span>
+            </div>
+            <div class="job-grid">
+                <div>
+                    <!-- Experience 1: Unified Mentor -->
+                    <div class="job-card reveal">
+                        <div class="when">Remote Internship</div>
+                        <h3>Data Science Intern</h3>
+                        <div class="org">Unified Mentor · Remote</div>
+                        <p>★ Performed comprehensive data cleaning, preprocessing, exploratory data analysis (EDA), and data visualization using <strong>Python, Pandas, NumPy, Matplotlib, and Seaborn</strong>.<br>★ Analyzed complex datasets to identify patterns, trends, and actionable business insights.<br>★ Developed analytical workflows and prepared structured, data-driven reports for decision-making.
+                        </p>
+                    </div>
+
+                    <!-- Experience 2: Jyesta Corporate -->
+                    <div class="job-card reveal">
+                        <div class="when">Remote Internship</div>
+                        <h3>AI Intern</h3>
+                        <div class="org">Jyesta Corporate · Remote</div>
+                        <p>★ Executed data cleaning, preprocessing, exploratory data analysis (EDA), and statistical visualization using <strong>Python, Pandas, NumPy, Matplotlib, and Seaborn</strong>.<br>★ Analyzed diverse datasets to uncover predictive trends, consumer behaviors, and high-impact business metrics.<br>★ Designed and implemented analytical workflows, delivering actionable data-driven reports.
+                        </p>
+                    </div>
+
+                    <!-- Education: B.Tech -->
+                    <div class="job-card reveal">
+                        <div class="when">2023 — 2026</div>
+                        <h3>B.Tech, Computer Science &amp; Engineering (IoT)</h3>
+                        <div class="org">GITA Autonomous College · Bhubaneswar, Odisha</div>
+                        <div class="org" style="color: #ffbb00;">CGPA: 7.90</div>
+                        <p>Pursuing Bachelor of Technology with a strong academic foundation in <strong>statistics, machine learning, data structures, and data analysis</strong>. Gained rigorous hands-on experience in building predictive models, data engineering pipelines, relational database design, and applying statistical and machine learning algorithms to solve real-world problems.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <!-- Certifications -->
+                    <div class="cred-card reveal">
+                        <span class="tape"></span>
+                        <h4>Certifications</h4>
+                        <ul>
+                            <li><strong>Amazon Web Services</strong> — AWS Cloud Foundations (2024)</li>
+                            <li><strong>Intel Corporation</strong> — Intel AI for Future Ready Workforce (2024)</li>
+                            <li><strong>PySpiders</strong> — Data Science using Python (2026)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Value Proposition -->
+                    <div class="cred-card reveal">
+                        <span class="tape"></span>
+                        <h4>Why it matters for data teams</h4>
+                        <ul>
+                            <li>I extract <strong>actionable business insights</strong> from raw data through structured statistical analysis and EDA</li>
+                            <li>I bridge <strong>ETL data pipelines, relational database architecture (MySQL), and Power BI visualization</strong></li>
+                            <li>Strong foundation in <strong>deep learning, transformers, RAG, and SHAP explainability</strong> for transparent AI</li>
+                        </ul>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 8px; margin-bottom: 36px;" class="reveal">
+                        <a href="https://www.linkedin.com/in/sradhanjali-pani-2a8793301/" target="_blank" rel="noopener"
+                            class="btn-ghost">Full profile on LinkedIn ↗</a>
+                    </div>
+
+                    <!-- Education: Diploma -->
+                    <div class="edu-card reveal">
+                        <div class="when" style="color: #027373;">2020 — 2023</div>
+                        <h3 style="color: #025940;">Diploma in Civil Engineering</h3>
+                        <div class="org" style="color: #d47714;">Govt. Polytechnic College, Kendrapada, Odisha</div>
+                        <p><span class="big" style="color: #193193;">71%</span></p>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="edu-card reveal">
+                        <div class="when" style="color: #ff0d00;">Core Competencies</div>
+                        <h3 style="color: #fea604;">Soft Skills &amp; Working Style</h3>
+                        <div class="org" style="color: #4d6801;">Professional Strengths</div>
+                        <p style="margin-top: 10px; font-weight: 500; font-size: 15px; line-height: 1.8;">
+                            ★ <strong>Problem Solving</strong> &nbsp;•&nbsp; <strong>Team Collaboration</strong><br>
+                            ★ <strong>Analytical Thinking</strong> &nbsp;•&nbsp; <strong>Communication</strong> &nbsp;•&nbsp; <strong>Adaptability</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+    <div class="wrap">
+        <div class="sec-head reveal">
+            <h2>My<br>Toolbox</h2>
+            <span class="note">tools I analyze &amp; build with ↓</span>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title">programming languages →</span>
+            <div class="skills-wall">
+                <span class="skill">Python</span>
+                <span class="skill">SQL</span>
+                <span class="skill">Bash (basic)</span>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title" style="color: var(--green);">data engineering →</span>
+            <div class="skills-wall">
+                <span class="skill">ETL / ELT</span>
+                <span class="skill">PySpark</span>
+                <span class="skill">Pandas</span>
+                <span class="skill">NumPy</span>
+                <span class="skill">Data Warehousing</span>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title">machine learning &amp; nlp →</span>
+            <div class="skills-wall">
+                <span class="skill">Deep Learning</span>
+                <span class="skill">Transformers</span>
+                <span class="skill">RAG</span>
+                <span class="skill">Model Evaluation</span>
+                <span class="skill">SHAP Explainability</span>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title" style="color: var(--green);">dataops &amp; pipelines →</span>
+            <div class="skills-wall">
+                <span class="skill">Apache Airflow</span>
+                <span class="skill">Pipeline Automation</span>
+                <span class="skill">Logging</span>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title">databases →</span>
+            <div class="skills-wall">
+                <span class="skill">MySQL</span>
+                <span class="skill">PostgreSQL</span>
+                <span class="skill">MongoDB</span>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title" style="color: var(--green);">cloud infrastructure &amp; devops →</span>
+            <div class="skills-wall">
+                <span class="skill">Docker</span>
+                <span class="skill">CI/CD</span>
+                <span class="skill">AWS</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <span class="skills-title">bi, tools &amp; frameworks →</span>
+            <div class="skills-wall" style="margin-bottom: 0;">
+                <span class="skill">Power BI</span>
+                <span class="skill">Power Query</span>
+                <span class="skill">DAX</span>
+                <span class="skill">Streamlit</span>
+                <span class="skill">Jupyter Notebook</span>
+                <span class="skill">Google Colab</span>
+                <span class="skill">PyCharm</span>
+                <span class="skill">TensorFlow / Keras</span>
+                <span class="skill">OpenCV</span>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top: 2rem;">
+            <span class="skills-title" style="color: var(--green);">core foundations →</span>
+            <div class="skills-wall" style="margin-bottom: 0;">
+                <span class="skill">Statistics</span>
+                <span class="skill">Data Structures</span>
+                <span class="skill">Exploratory Data Analysis</span>
+                <span class="skill">Data Visualization</span>
+                <span class="skill">Predictive Modeling</span>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="about"
+        style="border-top: 3px solid var(--ink); border-bottom: 3px solid var(--ink);">
+        <div class="wrap">
+            <div class="sec-head reveal">
+                <h2>About<br>Me</h2>
+                <span class="note">the mind behind the models</span>
+            </div>
+            <div class="about-grid reveal">
+                <div class="about-photo">
+                    <span class="tape" style="top: -14px; left: 50%; transform: translateX(-50%) rotate(-3deg);"></span>
+                    <img src="assets/Profile/Sradhanjali Pani.png"
+                        alt="Sradhanjali Pani — Data Scientist &amp; Machine Learning Specialist">
+                    <div class="cap">Sradhanjali — Bengaluru, Karnataka</div>
+                </div>
+                <div class="about-txt">
+                    <span class="mk"
+                        style="font-size: 24px; font-weight: 700; color: var(--orange); transform: rotate(-2deg); display: inline-block;">hello!
+                        :)</span>
+                    <h3>I'm a Data Scientist passionate about turning raw data into predictive intelligence.</h3>
+
+                    <p>Motivated <strong>Data Scientist candidate</strong> with strong foundations in <strong>statistics, machine learning, data structures, and data analysis</strong>. Experienced in developing data-driven solutions, building predictive models, and working with large datasets to generate actionable insights.</p>
+
+                    <p>Passionate about <span class="hl">machine learning, artificial intelligence, data visualization, and applying analytical techniques to solve real-world business problems</span>. From exploratory data analysis and ETL data pipelines to deploying machine learning models and crafting dynamic executive dashboards, I focus on accuracy, business value, and scalable engineering.
+                    </p>
+
+                    <div class="stat-row">
+                        <div class="stat">
+                            <b data-counter="2" data-decimals="0">2</b>
+                            <span>Internships in <br> Data Science &amp; AI</span>
+                        </div>
+                        <div class="stat"><b data-counter="3" data-decimals="0">3</b><span>Industry <br> Certifications</span></div>
+                        <div class="stat"><b data-counter="7.90" data-decimals="2">7.90</b><span>B.Tech CSE (IoT) <br> CGPA</span></div>
+                        <div class="stat"><b class="stat-beacon">&lt;24h</b><span>reply <br> time</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="build" class="reveal">
+    <div class="wrap">
+        <div class="sec-head reveal">
+            <h2>How I<br>Build</h2>
+            <span class="note">explore. model. deliver. 📊</span>
+        </div>
+
+        <div class="proc-grid">
+            <div class="proc reveal">
+                <div class="num">1.</div>
+                <h3>Understand</h3>
+                <p>I start by defining the business objective, exploring data distributions, and understanding requirements — breaking complex analytical challenges into structured development roadmaps.</p>
+            </div>
+
+            <div class="proc reveal">
+                <div class="num">2.</div>
+                <h3>Engineer &amp; Model</h3>
+                <p>I clean data, engineer domain features, and build models using <strong>Python, Pandas, SQL, Scikit-Learn, and ML algorithms</strong> — focusing on robust data pipelines and model accuracy.</p>
+            </div>
+
+            <div class="proc reveal">
+                <div class="num">3.</div>
+                <h3>Evaluate &amp; Ship</h3>
+                <p>I evaluate with <strong>SHAP explainability and model performance metrics</strong>, deliver interactive visualizations via <strong>Power BI &amp; Streamlit</strong>, and produce clear, data-driven reports.</p>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section class="cta" id="contact">
+        <div class="spray" style="top: 12%; left: 50%; margin-left: -220px;"></div>
+        <div class="sticker" style="top: 70px; right: 12%;">replies fast, promise!</div>
+        <div class="sticker" style="bottom: 90px; left: 10%; background: #fff; animation-delay: 2s;">data-driven &amp; impactful
+        </div>
+        
+        <div class="wrap">
+            <h2 class="reveal"><span class="outline">LET'S MAKE</span><br><span class="fill">SOMETHING.</span></h2>
+            <p class="reveal">Have an interesting dataset or problem worth solving? Let's turn raw data into intelligent, predictive solutions and actionable business impact, <span class="free">from exploration to insights.</span></p>
+            <div class="reveal" style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="mailto:sradhanjaliguddu601@gmail.com" class="btn-big">Email Me</a>
+                <a href="https://www.linkedin.com/in/sradhanjali-pani-2a8793301/" target="_blank" rel="noopener"
+                    class="btn-ghost">LinkedIn ↗</a>
+                <a href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener"
+                    class="btn-ghost">GitHub ↗</a>
+            </div>
+            <div class="reveal">
+                <button class="copy-email" type="button">✂ or click to copy: sradhanjaliguddu601@gmail.com</button>
+            </div>
+            <div class="reveal resume-btn-wrap">
+                <a href="assets/Resume/Sradhanjali_Pani_Resume.pdf" class="btn-resume-cta" download>
+                    <i class="fa-solid fa-download"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="band band-ink scroll-l">
+        <div class="band-inner" data-repeat>
+            <span>THANKS FOR SCROLLING <em>✿</em> Sradhanjali Pani <em>✿</em> DATA SCIENTIST &amp; ML <em>✿</em> </span>
+        </div>
+    </div>
+
+    <button class="back-top" type="button" aria-label="Back to top">↑ top</button>
+
+
+    <footer>
+        <div class="wrap foot-inner">
+
+            <div class="footer-links">
+
+                <a href="#work">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>Work</span>
+                </a>
+
+                <a href="#dayjob">
+                    <i class="fa-solid fa-building"></i>
+                    <span>Day Job</span>
+                </a>
+
+                <a href="#about">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About</span>
+                </a>
+
+                <a href="mailto:sradhanjaliguddu601@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/sradhanjali-pani-2a8793301/" target="_blank"
+                    rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+
+                <a href="https://github.com/Sradhanjaliguddu" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+
+            </div>
+
+            <span class="foot-mark">
+                engineered by Sradhanjali Pani — every insight, every model
+            </span>
+
+            <span style="font-size: 12px; color: rgba(251,246,234,0.55);">
+                © 2026 Sradhanjali Pani
+            </span>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
